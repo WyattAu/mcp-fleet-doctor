@@ -33,3 +33,13 @@ config parsed, and the agent simply had no capability.
 - No `unsafe` (`[workspace.lints.rust] unsafe_code = "forbid"`).
 - Unit tests must not require network, subprocesses, or fixtures on disk.
 - Dependency versions declared once, in `[workspace.dependencies]`.
+
+## Measurement tier
+
+MS-1 of the measurement standard (audit 2026-12-09 wave 2). One row per workspace member.
+
+| crate | tier | why | N/A items |
+|-------|------|-----|-----------|
+| mcp-doctor-core | T2 | domain model, probe contract and report rendering | MS-6 (CLI tool, no service), MS-7 (no distributed binary), MS-12 (no telemetry) |
+| mcp-doctor-probes | T2 | concrete MCP fleet probes | MS-6 (CLI tool, no service), MS-7 (no distributed binary), MS-12 (no telemetry) |
+| mcp-doctor-cli | T2 | CLI front-end | MS-6 (CLI tool, no service), MS-12 (no telemetry) |
