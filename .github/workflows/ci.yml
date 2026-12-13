@@ -6,6 +6,9 @@ on:
   pull_request:
 
 # Pinned by SHA per the estate's one-pin-per-action gate.
+permissions:
+  contents: read
+
 jobs:
   quality:
     uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@a1eb994babdbe1d94c1aef1858bd14ce0cd9b575
